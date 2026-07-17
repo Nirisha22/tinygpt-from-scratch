@@ -53,10 +53,17 @@ python sample.py --prompt "Curiosity is "     # generate text
 
 ### Prefer clicking to typing?
 
-Two double-click launchers are included for Windows (no terminal needed):
+Double-click launchers are included for Windows (no terminal needed):
 
 - **`train-the-model.bat`** — trains the model and saves it.
 - **`generate-text.bat`** — asks you for a phrase and writes text from it, on a loop.
+- **`publish-to-github.bat`** — pushes this project to your GitHub account.
+
+## Publishing to GitHub
+
+To put this project on GitHub, double-click **`publish-to-github.bat`** and
+answer two questions, or follow **[PUBLISHING.md](PUBLISHING.md)** for the
+manual steps.
 
 ---
 
