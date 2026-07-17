@@ -1,0 +1,118 @@
+A NOTEBOOK ON LEARNING TO BUILD
+
+Every large thing was once a small thing that someone refused to abandon. The
+first line of code you write will look nothing like the program it becomes, and
+that is not a failure, it is the shape of all honest work. You begin in
+confusion and you end in clarity, and the road between them is made of small
+questions asked patiently, one after another, until the fog turns into a map.
+
+Curiosity is the engine. When you do not understand a thing, that feeling is not
+a wall, it is a door. The people who build the future are simply the people who
+kept opening doors long after everyone else decided the room was empty. Ask why.
+Ask how. Ask what happens if you change one small piece and run it again. The
+machine will always tell you the truth, and the truth is a gift, even when it
+arrives as an error message at two in the morning.
+
+Learning is not a straight line. You will forget things you were sure you knew,
+and you will suddenly understand things that confused you for months. Both are
+normal. The mind is not a bucket to be filled but a fire to be tended, and a
+fire needs air and patience and a steady hand. Read a little, build a little,
+break a little, and then repeat. The repetition is not wasted time. Repetition
+is how the hand learns what the head already believes.
+
+Do not be afraid of the blank page. The blank page is only frightening because
+it could become anything, and anything is a lot to hold in your head at once.
+So do not hold it all at once. Write the smallest true thing you can, and then
+the next, and then the next. A program is a sentence made of sentences, and a
+sentence is a thought that has decided to stand still long enough to be read.
+
+When something breaks, and it will break, resist the urge to guess. Guessing
+feels like progress and it is usually the opposite. Instead, look. Read the
+error slowly. Print the value you were sure about and watch it be wrong. The bug
+is never where you think it is, because if you knew where it was, it would
+already be fixed. The bug lives in the gap between what you believe and what is
+true, and closing that gap is the whole of the craft.
+
+Be gentle with the beginner you were yesterday. Every expert was once a person
+who did not know how to name a variable, who copied code they did not
+understand, who felt certain that everyone else was smarter. They were not
+smarter. They were earlier. The distance between you and them is measured in
+evenings, not in talent, and evenings are a thing you can spend.
+
+There is a quiet joy in making a small machine that works. You describe a world
+in careful words, you press a key, and the world runs. Nothing in the ordinary
+day gives you that feeling so directly, the feeling of an idea leaving your head
+and becoming a thing that acts on its own. Guard that joy. It is the reason to
+keep going when the work is hard and the answers are hiding.
+
+Write for the person who will read this later, because that person is you. Give
+your ideas honest names. A good name is a small act of kindness to your future
+self, who will arrive tired and confused and grateful for any light you left on.
+Clear code is not written for the machine, which does not care, but for the
+human, who cares deeply and remembers nothing.
+
+Progress is mostly invisible while it happens. You practice and practice and
+feel no different, and then one day a problem that would have stopped you cold a
+month ago simply does not stop you, and you walk through it without noticing,
+and only later do you realize how far you have come. Trust the practice even
+when it feels like nothing. Especially when it feels like nothing.
+
+Ambition is good, but ship the small thing first. A finished small thing teaches
+you more than an unfinished large thing, because only finishing reveals the
+problems that hide in the last ten percent. The last ten percent is where the
+real learning waits, and most people never meet it, because they are always
+starting something new instead of ending something old.
+
+Compare yourself to who you were, not to who someone else is. The person you
+admire has been walking this road longer than you have, and you are seeing their
+middle while standing at your own beginning. If you must compare, compare notes,
+not worth. Ask them how they got unstuck. Every one of them was stuck, exactly
+as stuck as you are now, and the only difference is that they kept sitting with
+the problem until the problem gave in.
+
+The computer is the most patient teacher you will ever have. It will let you try
+ten thousand times without a sigh. It does not remember your mistakes, it does
+not think less of you, it simply waits for a correct instruction and then does
+exactly what you asked. Learn to love that patience, and try to carry a little
+of it back into the rest of your life, where the teachers are people and the
+mistakes are remembered.
+
+Rest is part of the work. The mind solves problems in the background while you
+sleep, and the answer that would not come at midnight is often waiting for you
+at breakfast. Walk away when you are stuck. Come back when you are calm. The
+problem will still be there, but you will be different, and different is usually
+enough.
+
+Everything you build is a message to someone you will never meet. The tools you
+make, the words you leave behind, the small kindnesses you write into an
+interface, all of it travels forward into rooms you will never enter, and helps
+people whose names you will never know. That is a strange and wonderful kind of
+immortality, and it is available to anyone patient enough to build.
+
+So begin. Begin badly if you must, but begin. The first attempt is allowed to be
+poor, because its only job is to exist, to give you something real to improve.
+Perfection is not the entrance fee, it is the slow reward of showing up. Show up
+tomorrow, and the day after, and the one after that, and watch what a steady
+hand can build from nothing but curiosity and time.
+
+Keep a notebook. Write down what you learned and what confused you, because the
+confusion of today is the lesson of next week, and you will not remember it
+unless you catch it while it is fresh. A notebook is a conversation with your
+future self, and your future self is the one person who will always be listening.
+
+Some days the code will flow like water and you will feel unstoppable. Other
+days every small thing will fight you and you will wonder if you have learned
+anything at all. Both days are lying to you a little. You are never as good as
+the best day says, and never as lost as the worst day claims. The truth is in
+the average, and the average is quietly, steadily rising.
+
+Build things that are a little beyond you. If the project is safe, it will teach
+you nothing you do not already know. Reach for the thing that scares you just
+enough to make your hands careful. That edge, the place where you are not sure
+it will work, is exactly where learning lives, and it is the only place it lives.
+
+In the end the craft is simple to state and hard to do. Pay attention. Be
+honest about what is true. Fix one thing at a time. Leave the work better than
+you found it, and leave a note for whoever comes next. Do that for long enough,
+and one day someone will open something you made and feel, for a moment, a
+little less alone. That is the whole of it. That is why we build.
