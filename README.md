@@ -1,5 +1,187 @@
 # tinygpt — a GPT built from scratch, in pure Python + NumPy
+# 🧠 TinyGPT From Scratch
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python"/>
+  <img src="https://img.shields.io/badge/NumPy-Neural%20Networks-013243?style=for-the-badge&logo=numpy"/>
+  <img src="https://img.shields.io/badge/Transformer-GPT-purple?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge"/>
+</p>
+
+---
+
+## 📖 Overview
+
+TinyGPT is a lightweight implementation of a GPT-style Transformer language model built completely from scratch using **Python** and **NumPy**.
+
+The purpose of this project is to understand the internal working of modern Large Language Models by implementing every major component manually instead of relying on frameworks such as PyTorch or TensorFlow.
+
+This project demonstrates the complete workflow of training and generating text using a custom-built Transformer architecture.
+
+---
+
+# ✨ Features
+
+- 🧠 GPT-style Transformer Architecture
+- 🔤 Character-level Tokenizer
+- ⚡ Multi-Head Self Attention
+- 📚 Transformer Blocks
+- 🎯 Feed Forward Neural Networks
+- 🔄 Layer Normalization
+- 📈 Adam Optimizer
+- 📝 Model Training Pipeline
+- 💬 Text Generation
+- ✅ Gradient Checking
+- 💾 Model Saving & Loading
+
+---
+
+# 🛠 Tech Stack
+
+- Python
+- NumPy
+- Transformer Architecture
+- Deep Learning Fundamentals
+
+---
+
+# 📂 Project Structure
+
+```text
+tinygpt/
+│
+├── assets/                 # Images & documentation
+├── data/                   # Training dataset
+├── tinygpt/
+│   ├── engine.py
+│   ├── model.py
+│   ├── nn.py
+│   ├── tokenizer.py
+│   └── __init__.py
+│
+├── train.py                # Model training
+├── sample.py               # Text generation
+├── gradcheck.py            # Gradient verification
+├── selftest.py             # Project tests
+├── requirements.txt
+├── model.npz               # Saved model
+└── README.md
+```
+
+---
+
+# ⚙️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/Nirisha22/tinygpt_from_scratch.git
+```
+
+Go into the project
+
+```bash
+cd tinygpt_from_scratch
+```
+
+Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+# 🚀 Train the Model
+
+```bash
+python train.py
+```
+
+The model will begin training on the provided dataset and save the learned parameters after training.
+
+---
+
+# 💬 Generate Text
+
+```bash
+python sample.py
+```
+
+Example prompt
+
+```
+Artificial Intelligence
+```
+
+Example generated output
+
+```
+Artificial Intelligence is transforming the way humans interact with technology...
+```
+
+---
+
+# 🧠 Learning Objectives
+
+This project was built to gain a deeper understanding of:
+
+- Transformer Architecture
+- Self Attention Mechanism
+- Tokenization
+- Neural Networks
+- Gradient Backpropagation
+- Optimizers
+- Language Modeling
+- Text Generation
+
+---
+
+# 📌 Future Improvements
+
+- Byte Pair Encoding (BPE) Tokenizer
+- Larger Dataset Support
+- GPU Acceleration
+- Better Sampling Strategies
+- Hugging Face Model Export
+- Web Interface using Streamlit
+- Fine-Tuning Support
+
+---
+
+# 🎯 Skills Demonstrated
+
+- Python Programming
+- Machine Learning Fundamentals
+- Deep Learning Concepts
+- Transformer Models
+- Large Language Models
+- Software Engineering
+- Problem Solving
+
+---
+
+# 👩‍💻 Author
+
+**Nirisha Chowdary**
+
+- GitHub: https://github.com/Nirisha22
+- Portfolio: https://nirisha-portfolio.netlify.app
+- LinkedIn: https://www.linkedin.com/in/nirisha-chowdary-368335248/
+
+---
+
+## ⭐ Support
+
+If you found this project useful, consider giving it a ⭐ on GitHub.
+
+It motivates me to build and share more AI projects.
+
+---
+
+<p align="center">
+Built with ❤️ by Nirisha Chowdary
+</p>
 A complete, working **GPT language model** with **no deep-learning framework** —
 no PyTorch, no TensorFlow, no autograd library. The only dependency is NumPy, and
 even the automatic differentiation (backpropagation) is written by hand, from
